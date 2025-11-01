@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pro Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator-container">
+    <header class="header">
+      <h1>Scientific Calculator</h1>
+      <button id="mode-toggle">🌙</button>
+    </header>
+
+    <main class="calculator">
+      <input type="text" id="display" readonly placeholder="0">
+
+      <div class="buttons">
+        <!-- Row 1 -->
+        <button class="btn func" data-func="clear">C</button>
+        <button class="btn func" data-func="back">⌫</button>
+        <button class="btn func" data-func="memory-clear">MC</button>
+        <button class="btn func" data-func="memory-recall">MR</button>
+
+        <!-- Row 2 -->
+        <button class="btn func" data-func="memory-add">M+</button>
+        <button class="btn func" data-func="memory-subtract">M-</button>
+        <button class="btn func" data-func="sqrt">√</button>
+        <button class="btn operator" data-value="/">÷</button>
+
+        <!-- Row 3 -->
+        <button class="btn func" data-func="square">x²</button>
+        <button class="btn func" data-func="cube">x³</button>
+        <button class="btn func" data-func="percent">%</button>
+        <button class="btn operator" data-value="*">×</button>
+
+        <!-- Row 4 -->
+        <button class="btn func" data-func="sin">sin</button>
+        <button class="btn func" data-func="cos">cos</button>
+        <button class="btn func" data-func="tan">tan</button>
+        <button class="btn operator" data-value="-">−</button>
+
+        <!-- Row 5 -->
+        <button class="btn func" data-func="log">log</button>
+        <button class="btn func" data-func="ln">ln</button>
+        <button class="btn func" data-value="π">π</button>
+        <button class="btn operator" data-value="+">+</button>
+
+        <!-- Row 6 -->
+        <button class="btn num" data-value="7">7</button>
+        <button class="btn num" data-value="8">8</button>
+        <button class="btn num" data-value="9">9</button>
+        <button class="btn func" data-func="inverse">1/x</button>
+
+        <!-- Row 7 -->
+        <button class="btn num" data-value="4">4</button>
+        <button class="btn num" data-value="5">5</button>
+        <button class="btn num" data-value="6">6</button>
+        <button class="btn func" data-func="parenthesis" data-value="(">(</button>
+
+        <!-- Row 8 -->
+        <button class="btn num" data-value="1">1</button>
+        <button class="btn num" data-value="2">2</button>
+        <button class="btn num" data-value="3">3</button>
+        <button class="btn func" data-func="parenthesis" data-value=")">)</button>
+
+        <!-- Row 9 -->
+        <button class="btn num zero" data-value="0">0</button>
+        <button class="btn num" data-value=".">.</button>
+        <button class="btn equals" id="equals">=</button>
+      </div>
+
+      <section class="history">
+        <h2>History</h2>
+        <ul id="history-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
